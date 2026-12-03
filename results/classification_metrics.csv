@@ -1,0 +1,11 @@
+model,fraud_accuracy,fraud_recall,fraud_f1,late_accuracy,late_recall,late_f1
+Logistic Regression,97.67,0.0,0.0,97.48,100.0,97.76
+Linear Discriminant Analysis,97.67,0.0,0.0,96.58,98.12,96.92
+Gaussian Naive Bayes,74.68,100.0,15.56,85.22,84.63,86.27
+Support Vector Machine,97.67,0.0,0.0,97.48,100.0,97.76
+k-Nearest Neighbors,97.63,0.0,0.0,77.22,78.22,79.02
+Random Forest,97.67,0.0,0.0,97.48,99.97,97.76
+Extra Trees,97.67,0.0,0.0,97.48,100.0,97.76
+Extreme Gradient Boosting,97.68,0.71,1.42,97.5,99.97,97.77
+Decision Tree,95.27,14.29,12.35,95.8,95.81,96.16
+Neural Network,97.67,0.0,0.0,97.4,99.7,97.68

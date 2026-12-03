@@ -1,0 +1,35 @@
+{
+  "author": "Athok",
+  "records": 180519,
+  "columns": 53,
+  "fraud_orders": 4062,
+  "fraud_rate": 0.0225,
+  "late_deliveries": 98977,
+  "late_rate": 0.5483,
+  "revenue_lost": -3883547.35,
+  "sales_by_market": {
+    "Europe": 9769198.32,
+    "LATAM": 9235762.09,
+    "Pacific Asia": 7434262.65,
+    "USCA": 4553499.92,
+    "Africa": 2061679.39
+  },
+  "fraud_by_payment": {
+    "TRANSFER": 4062
+  },
+  "late_by_category": {
+    "Cleats": 13496,
+    "Men's Footwear": 12121,
+    "Women's Apparel": 11476,
+    "Indoor/Outdoor Games": 10565,
+    "Fishing": 9516
+  },
+  "model_rows": 30000,
+  "fraud_cv_model": "Gaussian Naive Bayes",
+  "fraud_cv_accuracy": 74.2,
+  "fraud_cv_spread": 0.37,
+  "best_fraud_model": "Gaussian Naive Bayes",
+  "best_late_model": "Extreme Gradient Boosting",
+  "best_sales_model": "Linear Regression",
+  "best_quantity_model": "Extreme Gradient Boosting"
+}
