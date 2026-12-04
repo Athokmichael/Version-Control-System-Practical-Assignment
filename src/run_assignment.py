@@ -1,7 +1,5 @@
 """Compare supply-chain classifiers, regressors, and neural networks.
 
-Author: Athok
-
 The DataCo Global supply-chain file is read from data/DataCoSupplyChainDataset.csv.
 Descriptive figures use every row. Model comparison uses a fixed random sample so
 the nine classifiers, seven regressors, and neural networks can be trained on the
@@ -92,7 +90,6 @@ def summarise(data: pd.DataFrame) -> dict:
     loss = raw.loc[raw["Benefit per order"] < 0, "Benefit per order"].sum()
     fraud_orders = raw[raw["Order Status"] == "SUSPECTED_FRAUD"]
     summary = {
-        "author": "Athok",
         "records": int(len(raw)),
         "columns": int(raw.shape[1]),
         "fraud_orders": int(len(fraud_orders)),

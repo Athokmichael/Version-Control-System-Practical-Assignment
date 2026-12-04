@@ -1,7 +1,5 @@
 # Findings
 
-Author: Athok
-
 The DataCo file has 180,519 orders and 53 columns. Models were trained on 30,000 of those orders, drawn with random seed 42. Counts below use the full file. Scores use the held-out portion of the 30,000-row sample.
 
 ## What the orders show

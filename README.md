@@ -1,7 +1,5 @@
 # Version control practical: supply-chain models
 
-Author: Athok
-
 This project compares nine classifiers and seven regressors with neural networks on the DataCo Global supply-chain dataset. The same rows are used for fraud detection, late-delivery prediction, sales prediction, and order-quantity prediction.
 
 ## Dataset
