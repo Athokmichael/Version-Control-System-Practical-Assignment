@@ -1,0 +1,3 @@
+usage: run_assignment.py [-h] [--data DATA] [--output OUTPUT] [--rows ROWS]
+                         [--folds FOLDS]
+run_assignment.py: error: --rows must be nonnegative and --folds must be at least 2

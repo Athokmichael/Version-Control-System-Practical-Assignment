@@ -1,0 +1,90 @@
+Loaded 180519 records; modelling 30000 rows
+fraud: Majority baseline
+fraud: Logistic Regression
+/Users/Kyle/Documents/New project/version-control-review/.venv/lib/python3.10/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/Kyle/Documents/New project/version-control-review/.venv/lib/python3.10/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/Kyle/Documents/New project/version-control-review/.venv/lib/python3.10/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+fraud: Linear Discriminant Analysis
+/Users/Kyle/Documents/New project/version-control-review/.venv/lib/python3.10/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/Kyle/Documents/New project/version-control-review/.venv/lib/python3.10/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/Kyle/Documents/New project/version-control-review/.venv/lib/python3.10/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+fraud: Gaussian Naive Bayes
+fraud: Support Vector Machine
+/Users/Kyle/Documents/New project/version-control-review/.venv/lib/python3.10/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/Kyle/Documents/New project/version-control-review/.venv/lib/python3.10/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/Kyle/Documents/New project/version-control-review/.venv/lib/python3.10/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+fraud: k-Nearest Neighbors
+fraud: Random Forest
+fraud: Extra Trees
+fraud: Extreme Gradient Boosting
+fraud: Decision Tree
+fraud: Neural Network
+/Users/Kyle/Documents/New project/version-control-review/.venv/lib/python3.10/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/Kyle/Documents/New project/version-control-review/.venv/lib/python3.10/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/Kyle/Documents/New project/version-control-review/.venv/lib/python3.10/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+late: Majority baseline
+late: Logistic Regression
+/Users/Kyle/Documents/New project/version-control-review/.venv/lib/python3.10/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/Kyle/Documents/New project/version-control-review/.venv/lib/python3.10/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/Kyle/Documents/New project/version-control-review/.venv/lib/python3.10/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+late: Linear Discriminant Analysis
+/Users/Kyle/Documents/New project/version-control-review/.venv/lib/python3.10/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/Kyle/Documents/New project/version-control-review/.venv/lib/python3.10/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/Kyle/Documents/New project/version-control-review/.venv/lib/python3.10/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+late: Gaussian Naive Bayes
+late: Support Vector Machine
+/Users/Kyle/Documents/New project/version-control-review/.venv/lib/python3.10/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/Kyle/Documents/New project/version-control-review/.venv/lib/python3.10/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/Kyle/Documents/New project/version-control-review/.venv/lib/python3.10/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+late: k-Nearest Neighbors
+late: Random Forest
+late: Extra Trees
+late: Extreme Gradient Boosting
+late: Decision Tree
+late: Neural Network
+/Users/Kyle/Documents/New project/version-control-review/.venv/lib/python3.10/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+/Users/Kyle/Documents/New project/version-control-review/.venv/lib/python3.10/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+/Users/Kyle/Documents/New project/version-control-review/.venv/lib/python3.10/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+sales: Mean baseline
+sales: Lasso
+sales: Ridge
+sales: Light Gradient Boosting
+sales: Random Forest
+sales: Extreme Gradient Boosting
+sales: Decision Tree
+sales: Linear Regression
+sales: Neural Network
+quantity: Mean baseline
+quantity: Lasso
+quantity: Ridge
+quantity: Light Gradient Boosting
+quantity: Random Forest
+quantity: Extreme Gradient Boosting
+quantity: Decision Tree
+quantity: Linear Regression
+quantity: Neural Network
+TRAINING_COMPLETE
