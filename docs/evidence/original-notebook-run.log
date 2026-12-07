@@ -1,0 +1,9 @@
+Original commit: 472ec5337c37b4a3acd955210750b2ba9e03f84d
+Executing unchanged code cells in notebook order
+Executing cell 6
+Matplotlib is building the font cache; this may take a moment.
+Traceback (most recent call last):
+  File "/Users/Kyle/Documents/New project/version-control-review/execute_original.py", line 12, in <module>
+    exec(compile(''.join(cell['source']),f'notebook-cell-{index}','exec'),namespace)
+  File "notebook-cell-6", line 8, in <module>
+ModuleNotFoundError: No module named 'keras'

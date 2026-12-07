@@ -3,3 +3,5 @@ __pycache__/
 *.pyc
 .venv/
 _scan_mendeley.py
+.mpl-cache/
+results-small/

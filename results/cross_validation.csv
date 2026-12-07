@@ -1,0 +1,41 @@
+task,model,convergence_warnings,runtime_warnings,warning_messages,accuracy_mean,accuracy_std,recall_mean,recall_std,f1_mean,f1_std,mae_mean,mae_std,rmse_mean,rmse_std
+fraud,Majority baseline,0,0,[],97.67996557878318,0.07672696764262561,0.0,0.0,0.0,0.0,,,,
+fraud,Logistic Regression,0,36,"[""divide by zero encountered in matmul"", ""invalid value encountered in matmul"", ""overflow encountered in matmul""]",73.93126342400711,0.46984161203617675,100.0,0.0,15.109421863169265,0.3985536293098053,,,,
+fraud,Linear Discriminant Analysis,0,12,"[""divide by zero encountered in matmul"", ""invalid value encountered in matmul"", ""overflow encountered in matmul""]",97.67996557878318,0.07672696764262561,0.0,0.0,0.0,0.0,,,,
+fraud,Gaussian Naive Bayes,0,0,[],73.9688257287874,0.4523091353987285,100.0,0.0,15.127718610206449,0.3964846131065222,,,,
+fraud,Support Vector Machine,0,12,"[""divide by zero encountered in matmul"", ""invalid value encountered in matmul"", ""overflow encountered in matmul""]",73.9060681607166,0.43450844197054567,100.0,0.0,15.0966127351876,0.39319984157908955,,,,
+fraud,k-Nearest Neighbors,0,0,[],97.60895932051558,0.06897344462470108,0.5514855514855516,0.44863372587695494,1.050813965299131,0.8549861981049434,,,,
+fraud,Random Forest,0,0,[],96.75307502890671,0.20032718115125783,6.6841170727181085,1.1141646101067177,8.732692386704466,1.4662067612078293,,,,
+fraud,Extra Trees,0,0,[],97.25748265619806,0.10757552226983438,3.402449594159439,1.231637847827821,5.3791010455302235,1.8211976858528063,,,,
+fraud,Extreme Gradient Boosting,0,0,[],97.65905038529657,0.08822867225538826,0.0,0.0,0.0,0.0,,,,
+fraud,Decision Tree,0,0,[],96.20816224680483,0.14421169827627697,8.123844108300068,1.8585778268770792,9.04416842133723,2.058068402207318,,,,
+fraud,Neural Network,0,156,"[""divide by zero encountered in matmul"", ""invalid value encountered in matmul"", ""overflow encountered in matmul""]",97.67996557878318,0.07672696764262561,0.0,0.0,0.0,0.0,,,,
+late,Majority baseline,0,0,[],54.67199848549686,0.29456542608997655,100.0,0.0,70.69364437414521,0.24592678226940892,,,,
+late,Logistic Regression,0,36,"[""divide by zero encountered in matmul"", ""invalid value encountered in matmul"", ""overflow encountered in matmul""]",67.30486155585375,0.2223223103849795,53.760320061091534,0.9510323881939676,64.25426497805762,0.5223067032680443,,,,
+late,Linear Discriminant Analysis,0,12,"[""divide by zero encountered in matmul"", ""invalid value encountered in matmul"", ""overflow encountered in matmul""]",68.63904645462115,0.36092117805755886,58.40933515199646,0.3135275977061584,67.06763164108173,0.30604939302231227,,,,
+late,Gaussian Naive Bayes,0,0,[],68.7601816972548,0.2905782441598059,58.00333324768795,0.19852218194340018,66.99913032060113,0.1928421660298556,,,,
+late,Support Vector Machine,0,12,"[""divide by zero encountered in matmul"", ""invalid value encountered in matmul"", ""overflow encountered in matmul""]",67.51813961347393,0.23361605691424156,54.28847488626906,0.8820016597911572,64.62911161319262,0.4749029808645274,,,,
+late,k-Nearest Neighbors,0,0,[],61.17667795052987,0.10244538631332806,63.574907600183735,0.33682178309003413,64.16371549478312,0.3008776139546471,,,,
+late,Random Forest,0,0,[],71.00411160314206,0.18680843938019823,59.38726166629664,0.24333187754804497,69.13049483522025,0.2452712331155451,,,,
+late,Extra Trees,0,0,[],71.0540715294508,0.1711981520544847,58.768376464081456,0.25469421065002146,68.94326920578574,0.26184474295801513,,,,
+late,Extreme Gradient Boosting,0,0,[],70.55243253419928,0.07079327196448597,60.745586342294494,0.4035627622180246,69.28211322994234,0.2922098128846264,,,,
+late,Decision Tree,0,0,[],62.82647275330158,0.4462683827171296,66.64808165367266,0.7401784821523455,66.21846260049999,0.5804829132849936,,,,
+late,Neural Network,0,282,"[""divide by zero encountered in matmul"", ""invalid value encountered in matmul"", ""overflow encountered in matmul""]",70.07556827207308,0.13946712145269285,59.60375148634861,0.8461063837449531,68.52844519184505,0.5064996690389395,,,,
+sales,Mean baseline,0,0,[],,,,,,,96.28098730368895,0.7497560276940531,130.6210275688534,0.8220142352564086
+sales,Lasso,0,12,"[""divide by zero encountered in matmul"", ""invalid value encountered in matmul"", ""overflow encountered in matmul""]",,,,,,,55.09186259722509,0.1382717008700427,75.98497738112538,0.3391478612865761
+sales,Ridge,0,24,"[""divide by zero encountered in matmul"", ""invalid value encountered in matmul"", ""overflow encountered in matmul""]",,,,,,,55.07197110544869,0.1425191733819524,75.99201210006133,0.34108626198263703
+sales,Light Gradient Boosting,0,0,"[""X does not have valid feature names, but LGBMRegressor was fitted with feature names""]",,,,,,,39.796341574747764,0.3745116920404491,64.15921807432944,0.7379975746526032
+sales,Random Forest,0,0,[],,,,,,,38.94042544485188,0.40616123440820223,64.05365229319038,0.4861521286657262
+sales,Extreme Gradient Boosting,0,0,[],,,,,,,43.32436499771663,0.20418956730975008,66.08003382982595,0.38660441003006124
+sales,Decision Tree,0,0,[],,,,,,,50.211837919809625,0.2931736525808627,89.23193309325468,0.3762352810293404
+sales,Linear Regression,0,12,"[""divide by zero encountered in matmul"", ""invalid value encountered in matmul"", ""overflow encountered in matmul""]",,,,,,,55.071254950457046,0.14260947323551806,75.99202382242204,0.3411255633447255
+sales,Neural Network,0,453,"[""divide by zero encountered in matmul"", ""invalid value encountered in matmul"", ""overflow encountered in matmul""]",,,,,,,47.7426613792631,0.6303729473550521,68.17882387024333,0.32299431617597724
+quantity,Mean baseline,0,0,[],,,,,,,1.2684672105596824,0.008871218703106833,1.4556643588092453,0.012771611941333602
+quantity,Lasso,0,12,"[""divide by zero encountered in matmul"", ""invalid value encountered in matmul"", ""overflow encountered in matmul""]",,,,,,,0.9793338040750577,0.008348659525316885,1.220924647755732,0.01012936987420725
+quantity,Ridge,0,24,"[""divide by zero encountered in matmul"", ""invalid value encountered in matmul"", ""overflow encountered in matmul""]",,,,,,,0.9440086903406032,0.007035852669420048,1.2014679745935268,0.007851841156034113
+quantity,Light Gradient Boosting,0,0,"[""X does not have valid feature names, but LGBMRegressor was fitted with feature names""]",,,,,,,0.7057676907678151,0.00792104098460506,1.0774298386631136,0.009088156557768706
+quantity,Random Forest,0,0,[],,,,,,,0.6942382570812718,0.0056841316006340705,1.0743077467903879,0.007015488518953223
+quantity,Extreme Gradient Boosting,0,0,[],,,,,,,0.7667317589124044,0.006217984176397211,1.1185184319814045,0.008038507623875441
+quantity,Decision Tree,0,0,[],,,,,,,0.9051999248340806,0.0064026013593313285,1.512041679653237,0.005716095201623333
+quantity,Linear Regression,0,12,"[""divide by zero encountered in matmul"", ""invalid value encountered in matmul"", ""overflow encountered in matmul""]",,,,,,,0.9440049419517865,0.007035388521178007,1.2014681215722784,0.007851179991381001
+quantity,Neural Network,0,336,"[""divide by zero encountered in matmul"", ""invalid value encountered in matmul"", ""overflow encountered in matmul""]",,,,,,,0.7893191506998907,0.00829738655875118,1.1140047925744383,0.007792129473307454

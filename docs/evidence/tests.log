@@ -1,0 +1,10 @@
+test_order_lines_never_cross_evaluation_boundaries (test_assignment.EvaluationTests) ... ok
+test_outcomes_and_target_proxies_are_excluded (test_assignment.EvaluationTests) ... ok
+test_required_model_coverage (test_assignment.EvaluationTests) ... ok
+test_rfm_counts_distinct_orders_and_line_totals_once (test_assignment.EvaluationTests) ... ok
+test_unknown_categories_and_missing_numeric (test_assignment.EvaluationTests) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.014s
+
+OK
