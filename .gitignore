@@ -5,3 +5,4 @@ __pycache__/
 _scan_mendeley.py
 .mpl-cache/
 results-small/
+.venv-evaluation/

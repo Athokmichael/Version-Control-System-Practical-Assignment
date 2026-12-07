@@ -4,42 +4,53 @@ This project compares nine traditional classifiers and seven traditional regress
 
 The [source assignment and notebook](https://github.com/Peter26JumaOchieng/Version-Control-System-Practical-Assignment) provide the brief and reference workflow. This repository contains a portable implementation. Despite the source notebook's filename, its neural networks use Dense layers, not recurrent layers; this implementation uses scikit-learn multilayer perceptrons.
 
-## Setup and run
+## Existing application (preserved)
 
-Use Python 3.10 or newer in a virtual environment:
+The original working command and its dependencies are retained unchanged:
 
 ```bash
-python3 -m venv .venv
-# macOS/Linux:
-source .venv/bin/activate
-# Windows PowerShell instead: .venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
-python src/download_data.py
 python src/run_assignment.py --rows 30000
+```
+
+Its original checked-in outputs remain in `results/`, and its report remains in `docs/findings.md`. You can continue using your existing environment. The enhanced evaluation is an additional command with separate dependencies and outputs.
+
+## Enhanced evaluation setup and run
+
+Use Python 3.10–3.13 in a separate virtual environment:
+
+```bash
+python3 -m venv .venv-evaluation
+# macOS/Linux:
+source .venv-evaluation/bin/activate
+# Windows PowerShell instead: .venv-evaluation\Scripts\Activate.ps1
+python -m pip install -r requirements-evaluation.txt
+python src/download_data.py
+python src/run_evaluation.py --rows 30000
 python -m unittest discover -s tests -v
 ```
 
-On macOS, LightGBM and XGBoost need an OpenMP runtime (`brew install libomp`). Install the native dependencies for your Python architecture. Python packages are pinned in requirements.txt; the exact environment used for results is recorded in results/summary.json and requirements-lock.txt.
+On macOS, LightGBM and XGBoost need an OpenMP runtime (`brew install libomp`). Install the native dependencies for your Python architecture. Python packages are pinned in requirements-evaluation.txt; the exact environment used for results is recorded in evaluation-results/summary.json and requirements-evaluation-lock.txt.
 
 If the automated dataset download fails, download `DataCoSupplyChainDataset.csv` from the publisher and place it in `data/`. The downloader validates SHA-256 and offers an explicitly selected mirror fallback. The CSV is excluded from Git.
 
 ```bash
 python src/download_data.py --mirror
-python src/run_assignment.py --rows 5000 --output results-small
-python src/run_assignment.py --rows 0 --folds 3 --data /path/to/DataCoSupplyChainDataset.csv --output /path/to/results
+python src/run_evaluation.py --rows 5000 --output results-small
+python src/run_evaluation.py --rows 0 --folds 3 --data /path/to/DataCoSupplyChainDataset.csv --output /path/to/results
 ```
 
 `--rows 0` uses all rows and can take much longer. Descriptive analysis always uses the full CSV. Models use a deterministic row sample, then an 80/20 split that keeps each Order Id in one partition. All four tasks share that split. Three-fold CV uses training data only and also keeps orders separate. These are recorded order-item rows, not 180,519 distinct orders.
 
 ## Outputs and interpretation
 
-- [Measured findings](results/findings.md): generated model comparisons and limitations.
-- `results/classification_metrics.csv`: accuracy, precision, recall, F1, average precision and confusion counts for both classification tasks.
-- `results/regression_metrics.csv`: MAE and RMSE for sales and quantity.
-- `results/cross_validation.csv`: fold means, standard deviations and convergence warning counts for every model and task.
-- `results/analysis/`: missing values, correlations, sales trends, payment patterns, losses, fraud and delivery breakdowns, and aggregate RFM segments.
-- `results/analysis.png` and `results/model_comparison.png`: plots.
-- `results/summary.json`: input checksum, package versions, features, split sizes and CV-selected models.
+- [Measured findings](evaluation-results/findings.md): generated model comparisons and limitations.
+- `evaluation-results/classification_metrics.csv`: accuracy, precision, recall, F1, average precision and confusion counts for both classification tasks.
+- `evaluation-results/regression_metrics.csv`: MAE and RMSE for sales and quantity.
+- `evaluation-results/cross_validation.csv`: fold means, standard deviations and convergence warning counts for every model and task.
+- `evaluation-results/analysis/`: missing values, correlations, sales trends, payment patterns, losses, fraud and delivery breakdowns, and aggregate RFM segments.
+- `evaluation-results/analysis.png` and `evaluation-results/model_comparison.png`: plots.
+- `evaluation-results/summary.json`: input checksum, package versions, features, split sizes and CV-selected models.
 - [Completion audit](docs/completion-audit.md): original gaps, changes and execution evidence.
 - [Version control notes](docs/version-control.md): concepts and practical workflow.
 

@@ -7,7 +7,7 @@ from sklearn.pipeline import Pipeline
 from sklearn.linear_model import LogisticRegression
 from sklearn.model_selection import GroupShuffleSplit, StratifiedGroupKFold
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'src'))
-from run_assignment import feature_columns, preprocessing, classifiers, regressors
+from run_evaluation import feature_columns, preprocessing, classifiers, regressors
 from analysis import rfm_segments
 
 class EvaluationTests(unittest.TestCase):

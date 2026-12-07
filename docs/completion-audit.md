@@ -8,6 +8,10 @@ The published [assignment README](https://github.com/Peter26JumaOchieng/Version-
 
 This is a machine-learning practical managed using Git; it is not an implementation of a new version-control engine.
 
+## Compatibility preserved
+
+The existing `src/run_assignment.py`, `requirements.txt`, `results/` files and `docs/findings.md` are retained byte-for-byte from the previous repository version. The enhanced workflow is opt-in through `src/run_evaluation.py`, `requirements-evaluation.txt`, a separate virtual environment, and `evaluation-results/`. Existing commands and results are preserved. The preserved entrypoint was rerun successfully on 30,000 real rows after separating the enhanced application; see [compatibility run log](evidence/preserved-entrypoint-run.log). Compatibility was tested here; the creator’s own environment must still be checked after pulling.
+
 ## What was missing or incorrect
 
 | Area | Prior state | Completed change |
@@ -35,17 +39,17 @@ Two original artifacts were checked, to avoid confusing the assignment reference
 
 ## Completed application check
 
-Command: `python src/run_assignment.py --rows 30000` with the pinned packages and a project-local ARM OpenMP library on macOS.
+Command: `python src/run_evaluation.py --rows 30000` with the pinned packages and a project-local ARM OpenMP library on macOS.
 
 The completed application reached `TRAINING_COMPLETE` using the real dataset. It generated scores for 22 classification combinations and 18 regression combinations, including baselines; all 40 combinations have three-fold training CV. No order overlaps the holdout partitions. The deterministic sample yields 23,924 training rows and 6,076 test rows. Descriptive analysis uses all 180,519 rows, and RFM covers 20,652 customer IDs.
 
 Five automated tests passed: unseen categories with training-only preprocessing, exclusion of leaked outcomes and target proxies, order separation, correct RFM aggregation, and required model coverage. The CLI also rejects negative row counts. Plots were rendered and visually inspected. Dataset download verification was exercised on the real CSV; publisher download requests returned HTTP 403, so a public mirror was used. Its LF checksum is `994b3c8d24049cc46bf20e8161fedece9a9b95376cc0dc929921d76cf6b9bc0d`; converting line endings back to CRLF exactly matches the publisher's SHA-256 `fa6d022ed437155e1a2f0378710602848703c8a7f203f7ff5d77805bf8480aa6`.
 
-See [new execution log](evidence/completed-run.log), [test log](evidence/tests.log), [measured findings](../results/findings.md), [CV outputs](../results/cross_validation.csv) and [run provenance](../results/summary.json). Numerical runtime warning messages and counts are retained per model; predictions and CV scores are checked for finite values. These warnings warrant independent numerical-environment verification before relying on fine score differences.
+See [new execution log](evidence/completed-run.log), [test log](evidence/tests.log), [measured findings](../evaluation-results/findings.md), [CV outputs](../evaluation-results/cross_validation.csv) and [run provenance](../evaluation-results/summary.json). Numerical runtime warning messages and counts are retained per model; predictions and CV scores are checked for finite values. These warnings warrant independent numerical-environment verification before relying on fine score differences.
 
 ## Remaining limitations and unperformed work
 
-- The unchanged reference notebook has not completed a fresh end-to-end run. The portable completed application replaces that workflow; the audit does not claim to have repaired and rerun the legacy notebook itself.
+- The unchanged reference notebook has not completed a fresh end-to-end run. The portable enhanced application provides that workflow; the audit does not claim to have repaired and rerun the legacy notebook itself.
 - The full 180,519-row model-training run was not performed. Models were evaluated on 30,000 deterministic real rows, and `--rows 0` supports the full run. Full-data descriptive analysis was performed.
 - Fraud performance remains weak: the selected model's holdout F1 is approximately 16.24%, with many false alarms. This is a measured result, not an omitted model. Most other fraud models, including the MLP, detect few or no positives.
 - The best trained late-delivery models do not beat the majority baseline on positive-class F1 in this holdout, although their accuracy and precision differ. Baselines remain visible rather than treating a trained model's score as proof of improvement.

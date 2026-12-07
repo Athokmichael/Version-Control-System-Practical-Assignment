@@ -30,11 +30,11 @@ git switch -c complete-model-evaluation
 # Make changes, run the application and tests, inspect the diff.
 git diff --check
 git status --short
-git add README.md requirements.txt requirements-lock.txt src tests docs results
+git add README.md requirements-evaluation.txt requirements-evaluation-lock.txt src tests docs evaluation-results
 git commit -m "Complete reproducible supply-chain evaluation and analysis"
 git push -u origin complete-model-evaluation
 ```
 
-Open a pull request from the feature branch to `master`, have a collaborator review it, and merge after checks pass. To incorporate later changes, fetch and merge the target branch, resolve conflicting source code deliberately, then rerun experiments to regenerate affected metrics. `git log --oneline --graph --all` and `git show <commit>` provide the change history and review evidence. A workflow description is not proof that a teammate reviewed the work; no team participation is claimed here.
+Open a pull request from the feature branch to `main`, have a collaborator review it, and merge after checks pass. To incorporate later changes, fetch and merge the target branch, resolve conflicting source code deliberately, then rerun experiments to regenerate affected metrics. `git log --oneline --graph --all` and `git show <commit>` provide the change history and review evidence. A workflow description is not proof that a teammate reviewed the work; no team participation is claimed here.
 
 Git can branch, commit and inspect existing history offline. Subversion working copies can also make local edits and use some cached information offline, while recording centralized revisions requires the server. A remote copy provides redundancy, but all systems still benefit from backups.
